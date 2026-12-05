@@ -20,6 +20,7 @@ An evidence-led analysis of recorded meal demand, promotions, prices, fulfillmen
   <p><strong>القيمة الإدارية:</strong> توفر النتائج أساسًا لترتيب المراجعة وجمع البيانات وتصميم تجارب وتقييمات لاحقة؛ ولا تثبت تحسنًا تشغيليًا أو ربحية.</p>
   <p><a href="docs/final_report.md"><strong>التقرير التجاري العربي الكامل</strong></a></p>
   <p><a href="reports/Sufra_Express_Final_Report_AR.pdf"><strong>نسخة التقرير بصيغة PDF</strong></a> | <a href="reports/Sufra_Express_Final_Report_AR.docx"><strong>نسخة التقرير بصيغة Word</strong></a></p>
+  <p><a href="reports/Sufra_Express_Analysis_Expanded_AR.pdf"><strong>العرض التقديمي بصيغة PDF</strong></a> | <a href="reports/Sufra_Express_Analysis_Expanded_AR.pptx"><strong>العرض التقديمي بصيغة PowerPoint</strong></a></p>
 </div>
 
 > **Dataset date note:** The supplied date labels span January 1, 2024 – October 11, 2026. They were checked for internal consistency but have not been independently verified as historical dates.
@@ -203,6 +204,8 @@ All promotion and discount findings are interpreted as observational association
 ├── reports/
 │   ├── Sufra_Express_Final_Report_AR.docx
 │   ├── Sufra_Express_Final_Report_AR.pdf
+│   ├── Sufra_Express_Analysis_Expanded_AR.pptx
+│   ├── Sufra_Express_Analysis_Expanded_AR.pdf
 │   └── figures/
 │       ├── 01_weekly_demand.png
 │       ├── 02_category_pareto.png
