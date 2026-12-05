@@ -58,3 +58,10 @@ historical dates.
 Technical validation is complete with the documented limitations.
 The mandatory project is ready for final Git publication,
 subject to final staging and repository checks.
+
+## Final Presentation Correction
+
+Slides 1, 3, and 20 were corrected to reflect the actual mandatory project scope.
+Machine Learning remains optional and was not implemented.
+The presentation PDF and PPTX were intentionally replaced after the technical audit.
+The analytical results, final report, and figures remain unchanged.
