@@ -324,3 +324,12 @@ Future work could validate date and geographic metadata, collect cost and invent
 ---
 
 *No author, affiliation, instructor, license, build status, deployment status, coverage percentage, or machine-learning accuracy is stated because none is verified in the project artifacts.*
+
+## Final Technical Validation
+
+- [Date Reporting Validation](docs/date_reporting_validation.md)
+- [Reproducibility Validation](docs/reproducibility_validation.md)
+- [Final Technical Audit](docs/final_technical_audit.md)
+
+The mandatory analysis tasks are complete.
+Machine Learning and forecasting remain optional and deferred.

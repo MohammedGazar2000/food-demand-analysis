@@ -86,12 +86,16 @@ to cents).
 ### Q1 - Weekly demand
 
 - Mean 824,534.38; median 809,625; sample SD 125,670.29 orders per week.
-- Minimum: 380,065 orders in week 62. Maximum: 1,303,457 in week 48.
+- Minimum: 380,065 orders during March 3-9, 2025 (week 62). Maximum:
+  1,303,457 during November 25-December 1, 2024 (week 48).
 - Five highest-demand weeks: 48, 5, 60, 53, and 100. Five lowest: 62, 97, 16,
   29, and 35.
-- Largest WoW increase: 113.6674% from week 62 to 63 (+432,010 orders).
-- Largest WoW decrease: -55.8118% from week 61 to 62 (-480,040 orders).
-- Weeks 1-10 averaged 830,448.80 orders; weeks 136-145 averaged 746,028.00,
+- Largest WoW increase: 113.6674% from March 3-9, 2025 (week 62) to
+  March 10-16, 2025 (week 63) (+432,010 orders).
+- Largest WoW decrease: -55.8118% from February 24-March 2, 2025 (week 61)
+  to March 3-9, 2025 (week 62) (-480,040 orders).
+- Weeks 1-10, January 1-March 10, 2024, averaged 830,448.80 orders;
+  weeks 136-145, August 3-October 11, 2026, averaged 746,028.00,
   10.1657% lower relative to the first-period mean.
 - All 145 weekly totals sum to 119,557,485. The notebook describes fluctuation
   and endpoint change without attributing them to promotions or seasonality.
